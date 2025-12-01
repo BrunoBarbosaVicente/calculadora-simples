@@ -8,13 +8,13 @@ Uma aplicação **calculadora simples** desenvolvida em **Kotlin** para Android,
 
 > Você pode substituir os links abaixo pelas capturas de tela ou GIFs do seu app em ação.
 
-<img alt="Tela inicial da calculadora" src="C:\Users\Bruno\StudioProjects\Calculadora\imagens\tela_inicial.png"/>
+<img alt="Tela inicial da calculadora" src="imagens/tela_inicial.png"/>
 *Tela inicial com números e operadores*
 
-![Exemplo de cálculo](C:\Users\Bruno\StudioProjects\Calculadora\app\src\main\res\drawable\Captura de tela 2025-12-01 115523.png)  
+<img alt="Exemplo de cálculo" src="imagens/exemplo.png"/>  
 *Exemplo de operação: 7 + 8 = 15*
 
-![Resultado como inteiro](C:\Users\Bruno\StudioProjects\Calculadora\app\src\main\res\drawable\Captura de tela 2025-12-01 115538.png)  
+<img alt="Resultado como inteiro" src="imagens/resultado.png"/>  
 *Resultados inteiros exibidos com casas decimais*
 
 > Opcional: um GIF animado mostrando cliques e cálculo pode ser colocado assim:  
