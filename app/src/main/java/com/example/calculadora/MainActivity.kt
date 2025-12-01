@@ -70,6 +70,7 @@ class MainActivity : AppCompatActivity() {
         binding.btnAc.setOnClickListener {
             input = ""
             atualizarTela()
+
         }
     }
 }

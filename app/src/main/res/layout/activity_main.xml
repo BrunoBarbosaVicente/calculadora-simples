@@ -6,6 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:layout_alignParentBottom="false"
+    android:background="#000000"
     tools:context=".MainActivity">
 
     <Button
@@ -14,8 +15,12 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp"
+        android:background="#C75555"
         android:text="XD"
         android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btn0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btn1" />
 
@@ -24,35 +29,48 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp"
+        android:background="#C75555"
         android:text="."
         android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnIgual"
         app:layout_constraintStart_toEndOf="@+id/btn0"
-        app:layout_constraintTop_toTopOf="@+id/btn0" />
+        app:layout_constraintTop_toBottomOf="@+id/btn3" />
 
     <Button
         android:id="@+id/btnIgual"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
         android:layout_marginEnd="16dp"
+        android:layout_marginBottom="20dp"
+        android:background="#C75555"
         android:text="="
         android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/btnPonto"
-        app:layout_constraintTop_toTopOf="@+id/btnPonto" />
+        app:layout_constraintTop_toBottomOf="@+id/btnMais" />
 
     <Button
         android:id="@+id/btn0"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp"
+        android:background="#C75555"
         android:onClick="bntZero"
         android:text="0"
         android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toStartOf="@+id/btnPonto"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toEndOf="@+id/acBnt7"
-        app:layout_constraintTop_toTopOf="@+id/acBnt7" />
+        app:layout_constraintTop_toBottomOf="@+id/btn2" />
 
     <Button
         android:id="@+id/btn1"
@@ -60,8 +78,11 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="1"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/acBnt7"
+        app:layout_constraintEnd_toStartOf="@+id/btn2"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btn4" />
 
@@ -70,32 +91,43 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="3"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btnPonto"
+        app:layout_constraintEnd_toStartOf="@+id/btnMais"
         app:layout_constraintStart_toEndOf="@+id/btn2"
-        app:layout_constraintTop_toTopOf="@+id/btn2" />
+        app:layout_constraintTop_toBottomOf="@+id/btn6" />
 
     <Button
         android:id="@+id/btnMais"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
         android:layout_marginEnd="16dp"
+        android:background="#C75555"
         android:text="+"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btnIgual"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/btn3"
-        app:layout_constraintTop_toTopOf="@+id/btn3" />
+        app:layout_constraintTop_toBottomOf="@+id/btnMenos" />
 
     <Button
         android:id="@+id/btn2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="2"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn0"
+        app:layout_constraintEnd_toStartOf="@+id/btn3"
         app:layout_constraintStart_toEndOf="@+id/btn1"
-        app:layout_constraintTop_toTopOf="@+id/btn1" />
+        app:layout_constraintTop_toBottomOf="@+id/btn5" />
 
     <Button
         android:id="@+id/btn4"
@@ -103,8 +135,11 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="4"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn1"
+        app:layout_constraintEnd_toStartOf="@+id/btn5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btn7" />
 
@@ -113,42 +148,57 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="5"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn2"
+        app:layout_constraintEnd_toStartOf="@+id/btn6"
         app:layout_constraintStart_toEndOf="@+id/btn4"
-        app:layout_constraintTop_toTopOf="@+id/btn4" />
+        app:layout_constraintTop_toBottomOf="@+id/btn8" />
 
     <Button
         android:id="@+id/btnMenos"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
         android:layout_marginEnd="16dp"
+        android:background="#C75555"
         android:text="-"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btnMais"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/btn6"
-        app:layout_constraintTop_toTopOf="@+id/btn6" />
+        app:layout_constraintTop_toBottomOf="@+id/btnMultiplicar" />
 
     <Button
         android:id="@+id/btn6"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="6"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn3"
+        app:layout_constraintEnd_toStartOf="@+id/btnMenos"
         app:layout_constraintStart_toEndOf="@+id/btn5"
-        app:layout_constraintTop_toTopOf="@+id/btn5" />
+        app:layout_constraintTop_toBottomOf="@+id/btn9" />
 
     <Button
         android:id="@+id/btn9"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="9"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn6"
+        app:layout_constraintEnd_toStartOf="@+id/btnMultiplicar"
         app:layout_constraintStart_toEndOf="@+id/btn8"
-        app:layout_constraintTop_toTopOf="@+id/btn8" />
+        app:layout_constraintTop_toBottomOf="@+id/btnPorcentagem" />
 
     <Button
         android:id="@+id/btn7"
@@ -156,8 +206,11 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="7"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn4"
+        app:layout_constraintEnd_toStartOf="@+id/btn8"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btnAc" />
 
@@ -166,60 +219,79 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="8"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn5"
+        app:layout_constraintEnd_toStartOf="@+id/btn9"
         app:layout_constraintStart_toEndOf="@+id/btn7"
-        app:layout_constraintTop_toTopOf="@+id/btn7" />
+        app:layout_constraintTop_toBottomOf="@+id/btnDel" />
 
     <Button
         android:id="@+id/btnMultiplicar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
         android:layout_marginEnd="16dp"
+        android:background="#C75555"
         android:text="X"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btnMenos"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/btn9"
-        app:layout_constraintTop_toTopOf="@+id/btn9" />
+        app:layout_constraintTop_toBottomOf="@+id/btnDividir" />
 
     <Button
         android:id="@+id/btnPorcentagem"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="%"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn9"
+        app:layout_constraintEnd_toStartOf="@+id/btnDividir"
         app:layout_constraintStart_toEndOf="@+id/btnDel"
-        app:layout_constraintTop_toTopOf="@+id/btnDel" />
+        app:layout_constraintTop_toBottomOf="@+id/textResult" />
 
     <Button
         android:id="@+id/btnDividir"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
         android:layout_marginEnd="16dp"
+        android:background="#FFFFFF"
+        android:backgroundTint="#FDFFFFFF"
         android:text="/"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btnMultiplicar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/btnPorcentagem"
-        app:layout_constraintTop_toTopOf="@+id/btnPorcentagem" />
+        app:layout_constraintTop_toBottomOf="@+id/textResult" />
 
     <Button
         android:id="@+id/btnDel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="11dp"
+        android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="Del"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn8"
+        app:layout_constraintEnd_toStartOf="@+id/btnPorcentagem"
         app:layout_constraintStart_toEndOf="@+id/btnAc"
-        app:layout_constraintTop_toTopOf="@+id/btnAc" />
+        app:layout_constraintTop_toBottomOf="@+id/textResult" />
 
     <TextView
         android:id="@+id/nameCalculadora"
         android:layout_width="166dp"
         android:layout_height="43dp"
-        android:layout_marginTop="44dp"
+        android:layout_marginTop="50dp"
         android:text="Calculadora"
         android:textAlignment="center"
         android:textSize="25dp"
@@ -235,16 +307,20 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="8dp"
+        android:background="#C75555"
         android:text="AC"
         android:textAlignment="center"
+        app:layout_constraintBottom_toTopOf="@+id/btn7"
+        app:layout_constraintEnd_toStartOf="@+id/btnDel"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textResult" />
 
     <TextView
         android:id="@+id/textResult"
-        android:layout_width="410dp"
-        android:layout_height="328dp"
+        android:layout_width="418dp"
+        android:layout_height="327dp"
         android:layout_marginTop="16dp"
+        android:paddingTop="100dp"
         android:textAlignment="center"
         android:textSize="24sp"
         android:textStyle="bold"
