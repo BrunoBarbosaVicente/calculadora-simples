@@ -6,8 +6,6 @@ Uma aplicação **calculadora simples** desenvolvida em **Kotlin** para Android,
 
 ## Demonstração
 
-> Você pode substituir os links abaixo pelas capturas de tela ou GIFs do seu app em ação.
-
 <img alt="Tela inicial da calculadora" src="imagens/tela_inicial.png" width="300"/>
 
 *Tela inicial com números e operadores*
@@ -18,8 +16,6 @@ Uma aplicação **calculadora simples** desenvolvida em **Kotlin** para Android,
 <img alt="Resultado como inteiro" src="imagens/resultado.png" width="300"/>  
 *Resultados inteiros exibidos com casas decimais*
 
-> Opcional: um GIF animado mostrando cliques e cálculo pode ser colocado assim:  
-`![GIF da calculadora](imagens/demo_calculadora.gif)`
 
 ---
 
