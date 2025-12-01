@@ -8,7 +8,7 @@ Uma aplicação **calculadora simples** desenvolvida em **Kotlin** para Android,
 
 > Você pode substituir os links abaixo pelas capturas de tela ou GIFs do seu app em ação.
 
-<img alt="Tela inicial da calculadora" src="\StudioProjects\Calculadora\imagens\tela_inicial.png"/>
+<img alt="Tela inicial da calculadora" src="C:\Users\Bruno\StudioProjects\Calculadora\imagens\tela_inicial.png"/>
 *Tela inicial com números e operadores*
 
 ![Exemplo de cálculo](C:\Users\Bruno\StudioProjects\Calculadora\app\src\main\res\drawable\Captura de tela 2025-12-01 115523.png)  
