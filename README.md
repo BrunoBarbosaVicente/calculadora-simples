@@ -1,60 +1,76 @@
-# Calculadora Android em Kotlin
+# 📱 Calculadora Android em Kotlin
 
-Uma aplicação **calculadora simples** desenvolvida em **Kotlin** para Android, permitindo realizar operações básicas como soma, subtração, multiplicação e divisão. O projeto utiliza **View Binding** e a biblioteca [exp4j](https://www.objecthunter.net/exp4j/) para avaliar expressões matemáticas.
-
----
-
-## Demonstração
-
-<img alt="Tela inicial da calculadora" src="imagens/tela_inicial.png" width="300"/>
-
-*Tela inicial com números e operadores*
-
-<img alt="Exemplo de cálculo" src="imagens/exemplo.png" width="300"/>  
-*Exemplo de operação: 7 + 8 = 15*
-
-<img alt="Resultado como inteiro" src="imagens/resultado.png" width="300"/>  
-*Resultados inteiros exibidos com casas decimais*
-
+Uma aplicação **calculadora simples e intuitiva**, desenvolvida em **Kotlin** para Android. O projeto foi criado com foco em boas práticas de programação, utilizando **View Binding** para a interface e a biblioteca **exp4j** para garantir cálculos matemáticos precisos.
 
 ---
 
-## Funcionalidades
+## 🎥 Demonstração em Ação
 
-- Números de 0 a 9.
-- Operações básicas: `+`, `-`, `X` (multiplicação) e `/`.
-- Suporte a números decimais.
-- Botão `=` para calcular a expressão.
-- Resultado exibido como **inteiro quando não há casas decimais**.
-- Botão `AC` para limpar toda a entrada.
-- Botão `Del` para apagar o último caractere.
-- Tratamento de erros em expressões inválidas.
+<video src="/videos/calculadoraSimples.mp4" width="320" height="auto" autoplay loop muted playsinline></video>
 
 ---
 
-## Tecnologias Utilizadas
+## ✨ Funcionalidades
 
-- **Kotlin** – Linguagem principal.
-- **Android Studio** – IDE de desenvolvimento.
-- **View Binding** – Para acessar elementos da UI de forma segura.
-- **exp4j** – Biblioteca para avaliação de expressões matemáticas.
-
----
-
-## Estrutura do Código
-
-- `MainActivity.kt` – Lógica da calculadora e eventos de clique.
-- `activity_main.xml` – Layout da interface com botões e TextView.
-- `ActivityMainBinding` – Gerado pelo View Binding para acessar elementos da UI.
+- ✅ **Entrada numérica:** Botões de `0` a `9`.
+- ✅ **Operações matemáticas:** Soma (`+`), Subtração (`-`), Multiplicação (`×`) e Divisão (`/`).
+- ✅ **Números decimais:** Suporte completo para cálculos com vírgula/ponto.
+- ✅ **Resultados inteligentes:** O app exibe o resultado como **número inteiro** sempre que não houver casas decimais (ex: `7 + 1` exibe `8`, e não `8.0`).
+- ✅ **Botão `AC` (All Clear):** Limpa toda a tela e reinicia a expressão.
+- ✅ **Botão `Del` (Backspace):** Remove o último caractere digitado.
+- ✅ **Tratamento de erros:** Bloqueia expressões inválidas e evita que o app feche inesperadamente.
 
 ---
 
-## Como Usar
+## 🛠️ Tecnologias e Ferramentas
 
-1. Abra o projeto no Android Studio.
-2. Adicione a dependência do **exp4j** no `build.gradle (Module)`:
+| Tecnologia | Finalidade |
+| :--- | :--- |
+| **Kotlin** | Linguagem principal do projeto. |
+| **Android Studio** | Ambiente de Desenvolvimento Integrado (IDE). |
+| **View Binding** | Substitui o `findViewById`, tornando o código mais seguro e limpo. |
+| **exp4j** | Biblioteca externa especializada em avaliar expressões matemáticas complexas. |
 
-```gradle
+---
+
+## 📂 Estrutura do Projeto
+
+```bash
+📦 app
+ ┣ 📂 src/main/java/com/example/calculadora
+ ┃ ┗ 📜 MainActivity.kt        # Lógica principal, eventos de clique e cálculos
+ ┣ 📂 src/main/res/layout
+ ┃ ┗ 📜 activity_main.xml      # Design da interface (botões, display e estilos)
+ ┗ 📂 videos                    # Pasta onde o vídeo de demonstração está salvo
+   ┗ 📜 demonstracao.mp4
+
+   🚀 Como executar o projeto
+Clone este repositório:
+
+bash
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+Abra a pasta do projeto no Android Studio.
+
+Adicione a dependência da biblioteca exp4j no arquivo build.gradle do módulo (app):
+
+gradle
 dependencies {
     implementation 'net.objecthunter:exp4j:0.4.8'
 }
+Clique em "Sync Now" para baixar a biblioteca.
+
+Conecte um dispositivo físico ou inicie um emulador e pressione o botão Run (triângulo verde) para instalar o app.
+
+🧠 Melhorias Futuras (Sugestões para evoluir o app)
+🔲 Adicionar suporte a parênteses para cálculos mais elaborados.
+
+🔲 Implementar modo escuro (Dark Mode) seguindo as diretrizes do Material Design.
+
+🔲 Criar um histórico de cálculos recentes.
+
+🔲 Adicionar animações sutis ao pressionar os botões.
+
+📄 Licença
+Este projeto está sob a licença MIT. Sinta-se totalmente à vontade para estudar, modificar, compartilhar e usar este código como base para seus próprios projetos.
+
+Desenvolvido com ❤️ por Seu Nome
