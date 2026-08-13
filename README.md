@@ -6,7 +6,7 @@ Uma aplicação **calculadora simples e intuitiva**, desenvolvida em **Kotlin** 
 
 ## 🎥 Demonstração em Ação
 
-<video src="/videos/calculadoraSimples.mp4" width="320" height="auto" autoplay loop muted playsinline></video>
+<img src="/imagens/calculadoraSimples-ezgif.com-video-to-gif-converter.gif" width="320" alt="Demonstração da calculadora rodando em loop">
 
 ---
 
