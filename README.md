@@ -43,34 +43,41 @@ Uma aplicação **calculadora simples e intuitiva**, desenvolvida em **Kotlin** 
  ┃ ┗ 📜 activity_main.xml      # Design da interface (botões, display e estilos)
  ┗ 📂 videos                    # Pasta onde o vídeo de demonstração está salvo
    ┗ 📜 demonstracao.mp4
+```
 
-   🚀 Como executar o projeto
-Clone este repositório:
+---
 
-bash
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
-Abra a pasta do projeto no Android Studio.
+## 🚀 Como executar o projeto
 
-Adicione a dependência da biblioteca exp4j no arquivo build.gradle do módulo (app):
+1. **Clone este repositório**:
+```bash
+   git clone https://github.com/seu-usuario/nome-do-repositorio.git
+```
+2. **Abra a pasta do projeto no Android Studio.**
 
+3. **Adicione a dependência da biblioteca exp4j no arquivo build.gradle do módulo (app):**
+
+```
 gradle
 dependencies {
     implementation 'net.objecthunter:exp4j:0.4.8'
 }
-Clique em "Sync Now" para baixar a biblioteca.
+```
+4. **Clique em "Sync Now" para baixar a biblioteca.**
 
-Conecte um dispositivo físico ou inicie um emulador e pressione o botão Run (triângulo verde) para instalar o app.
+5. **Conecte um dispositivo físico ou inicie um emulador e pressione o botão Run (triângulo verde) para instalar o app.**
 
-🧠 Melhorias Futuras (Sugestões para evoluir o app)
-🔲 Adicionar suporte a parênteses para cálculos mais elaborados.
+---
 
-🔲 Implementar modo escuro (Dark Mode) seguindo as diretrizes do Material Design.
+## 🧠 Melhorias Futuras (Sugestões para evoluir o app)
+- [ ]  Adicionar suporte a parênteses para cálculos mais elaborados.
+- [ ]  Implementar modo escuro (Dark Mode) seguindo as diretrizes do Material Design.
+- [ ]  Criar um histórico de cálculos recentes.
+- [ ]  Adicionar animações sutis ao pressionar os botões.
 
-🔲 Criar um histórico de cálculos recentes.
+---
 
-🔲 Adicionar animações sutis ao pressionar os botões.
-
-📄 Licença
+## 📄 Licença
 Este projeto está sob a licença MIT. Sinta-se totalmente à vontade para estudar, modificar, compartilhar e usar este código como base para seus próprios projetos.
 
-Desenvolvido com ❤️ por Seu Nome
+Desenvolvido com ❤️ por Bruno Barbosa Vicente
